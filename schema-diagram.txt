@@ -1,0 +1,25 @@
+Simple Schema Diagram (collections)
+
+users
+ - _id
+ - name
+ - email
+ - passwordHash
+ - role
+
+customers
+ - _id
+ - name
+ - email
+ - phone
+ - company
+ - ownerId (ref users._id)
+
+leads
+ - _id
+ - customerId (ref customers._id)
+ - title
+ - description
+ - status (New, Contacted, Converted, Lost)
+ - value
+ - createdAt
